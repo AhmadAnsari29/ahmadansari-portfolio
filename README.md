@@ -14,7 +14,7 @@
 
 ## What's inside
 
-- **Home** — hero, skills, 3D tech-stack keycap wall, experience, client logos, featured builds, 89+ websites grouped by industry in a scrolling showcase, case studies, project deck, FAQ and contact.
+- **Home** — hero, skills, 3D tech-stack keycap wall, experience, client logos, featured builds, websites grouped by industry in a scrolling showcase, case studies, project deck, FAQ and contact.
 - **/portfolio** — client portals, CRM builds and the full websites list with an industry filter.
 - **/ai-agents** — AI voice agents and live demos.
 - **/case-studies/:slug** — long-form case studies (FCRE, Vesta Lending, Genius AI System).
